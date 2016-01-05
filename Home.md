@@ -26,7 +26,7 @@ If you don't see this section you might need to select them manually. To do this
 
 ![Choose items](http://i.imgur.com/TmhKzt6.png)
 
-On the 'Choose Toolbox Items' form click the 'Browse...' button.
+On the 'Choose Toolbox Items' form click the 'Browse...' button and select the 'DarkUI.dll' file.
 
 ![Browse](http://i.imgur.com/g20BlQ7.png)
 
