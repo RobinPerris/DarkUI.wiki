@@ -71,3 +71,23 @@ public partial class Form1 : DarkDialog
     }
 }
 ```
+
+It'll look very similar to a `DarkForm` except you'll now have an 'Ok' button at the bottom.
+
+![DarkDialog](http://i.imgur.com/NLINRbL.png)
+
+This is the dialog footer, and can be changed to show a different combination of standard dialog action buttons.
+
+Currently, the following combinations are possible.
+
+* Ok
+* Close
+* OkCancel
+* YesNo
+* YesNoCancel
+* AbortRetryIgnore
+* RetryCancel
+
+You can define which buttons are shown by the dialog by modifying the `DialogButtons` property.
+
+![Dialog buttons](http://i.imgur.com/2zGrPEj.png)
