@@ -55,3 +55,19 @@ public partial class Form1 : DarkForm
 You should immediately see your changes in the designer.
 
 ![New DarkForm](http://i.imgur.com/GQK5C2c.png)
+
+### Using the DarkDialog super class
+
+`DarkDialog` is a `DarkForm` with additional functionality which simplifies creating dialog forms.
+
+As before with the `DarkForm` example, simply change any instance of `Form` to `DarkDialog` to use this class.
+
+```csharp
+public partial class Form1 : DarkDialog
+{
+    public Form1()
+    {
+        InitializeComponent();
+    }
+}
+```
