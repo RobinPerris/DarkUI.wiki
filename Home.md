@@ -1,21 +1,19 @@
-### Table of contents
+**DarkUI** is a dark themed control and docking library for .NET WinForms. Contained within the library are dozens of components which can be combined to create simple, clean, and performant user interfaces in the style of popular tabbed document interfaces such as Visual Studio, Photoshop, WebStorm, and XCode.
 
-Introduction
+### Getting started
 
-[[Adding DarkUI to your project|Adding DarkUI to your project]]
-Learn how to add DarkUI to your project and gain access to the components.
+* [[Using DarkUI|Using DarkUI]] - Learn how to add DarkUI to your project.
 
-[[Getting started with forms|Getting started with forms]]
-Create your first form and find out how to create dialogs and message boxes.
+* [[Forms and dialogs|Forms and dialogs]] - Create forms and dialogs.
 
-Controls
+### Controls
 
 [TBA]
 
-Docking
+### Docking
 
 [TBA]
 
-Advanced
+### Advanced
 
 [TBA]
