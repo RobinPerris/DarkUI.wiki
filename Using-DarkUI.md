@@ -1,4 +1,4 @@
-### Getting started
+### Referencing DarkUI
 
 To begin using DarkUI within a WinForms project simply reference it within Visual Studio.
 
