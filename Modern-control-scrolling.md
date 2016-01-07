@@ -4,6 +4,8 @@ In Windows Vista the guidelines for mouse wheel control scrolling changed. Previ
 
 To emulate this behaviour in .NET WinForms there are various solutions available, with the best one probably being the usage of the `IMessageFilter` interface.
 
+### ControlScrollFilter class
+
 DarkUI contains an instance of this implementation which will intercept all incoming mouse wheel events and re-route them to the control you're currently hovering over instead of the focused control.
 
 This functionality is encapsulated in the `ControlScrollFilter` class.
