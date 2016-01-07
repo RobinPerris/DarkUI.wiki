@@ -39,4 +39,4 @@ To enable this functionality within your application, simply add the following l
 Application.AddMessageFilter(new ControlScrollFilter());
 ```
 
-Personally I place this within the `Program` class just before calling `Application.Run()`.
+Personally I place this within the `Program` class just before calling `Application.Run()`
