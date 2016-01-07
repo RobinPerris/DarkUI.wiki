@@ -11,15 +11,3 @@
 * [[Responsive layouts|Responsive layouts]] - Develop responsive control layouts.
 
 * [[Tabbed document interface|Tabbed document interface]] - Design a Visual Studio style interface.
-
-### Controls
-
-[TBA]
-
-### Docking
-
-[TBA]
-
-### Advanced
-
-[TBA]
