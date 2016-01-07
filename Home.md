@@ -6,6 +6,8 @@
 
 * [[Forms and dialogs|Forms and dialogs]] - Create forms and dialogs.
 
+* [[Responsive layouts|Responsive layouts]] - Designing responsive control layouts.
+
 ### Controls
 
 [TBA]
