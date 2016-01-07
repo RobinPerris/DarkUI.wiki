@@ -10,7 +10,7 @@
 
 * [[Responsive layouts|Responsive layouts]] - Develop responsive control layouts.
 
-* [[Tabbed document interface|Tabbed document interface]] - Design a Visual Studio style tabbed interface using DarkDockPanel.
+* [[Tabbed document interface|Tabbed document interface]] - Design a Visual Studio style interface.
 
 ### Controls
 
