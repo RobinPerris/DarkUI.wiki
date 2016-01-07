@@ -13,7 +13,6 @@ using DarkUI.Controls;
 using DarkUI.Docking;
 using DarkUI.Forms;
 using DarkUI.Renderers;
-using DarkUI.Win32;
 ```
 
 ### Using DarkUI controls
