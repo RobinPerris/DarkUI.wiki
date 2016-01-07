@@ -4,9 +4,13 @@
 
 * [[Using DarkUI|Using DarkUI]] - Learn how to add DarkUI to your project.
 
+* [[Modern control scrolling|Modern control scrolling]] - Enable intuitive control scrolling.
+
 * [[Forms and dialogs|Forms and dialogs]] - Create forms and dialogs.
 
-* [[Responsive layouts|Responsive layouts]] - Developing responsive control layouts.
+* [[Responsive layouts|Responsive layouts]] - Develop responsive control layouts.
+
+* [[Tabbed document interface|Tabbed document interface]] - Design a Visual Studio style tabbed interface using DarkDockPanel.
 
 ### Controls
 
