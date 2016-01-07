@@ -34,3 +34,45 @@ With the `DockContentDragFilter` in place you'll be able to click & drag the too
 With the `DockResizeFilter` in place your single-pixel borders will actually act like they're 5 pixels wide, making them much easier for users to interact with. Dragging these splitters will also give you a nice semi-transparent guideline.
 
 ![Region splitter](http://i.imgur.com/b7gIcJ0.png)
+
+### Creating DarkDockContent
+
+The super class for all dock content is `DarkDockContent`. This is built on top of the `UserControl` class and can be modified in much the same way. As such, you can fully design your tabbed content using the visual designer.
+
+DarkUI also exposes two specialised types of dock content called `DarkDocument` and `DarkToolWindow`. Documents are limited to the Document region of the dock panel and tool windows are limited to the Left, Right, and Bottom regions. `DarkToolWindow` objects have the additional ability to be dragged between dock groups and regions.
+
+To inherit from these classes simply create a blank `UserControl` and change the super class.
+
+```csharp
+public partial class ToolWindow : DarkToolWindow
+{
+    public ToolWindow()
+    {
+        InitializeComponent();
+    }
+}
+```
+
+This will leave you with a blank tool window with the header visible in the designer.
+
+![Tool window](http://i.imgur.com/Ew6W9fr.png)
+
+You can change the header/tab text with the `DockText` property. You can define which dock region the content will be added to by modifying the `DefaultDockArea` property. You can also set an image in the header with the `Icon` property.
+
+Adding a `DarkTreeView` and `DarkToolStrip` control allows us to create a simple project explorer window.
+
+![Project explorer](http://i.imgur.com/VXIgV3h.png)
+
+Placing this content within the dock panel is incredibly simple.
+
+```csharp
+DockPanel.AddContent(new ToolWindow());
+```
+
+If we run the application we'll see a very sparse dock panel.
+
+![Example](http://i.imgur.com/ez9PIl4.png)
+
+However, once we add more tool windows across multiple regions and load in some `DockDocument` controls, we have a pretty feature complete tabbed document interface.
+
+![Full interface](http://i.imgur.com/f2snz6P.png)
