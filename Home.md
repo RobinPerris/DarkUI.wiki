@@ -6,7 +6,7 @@
 
 * [[Forms and dialogs|Forms and dialogs]] - Create forms and dialogs.
 
-* [[Responsive layouts|Responsive layouts]] - Designing responsive control layouts.
+* [[Responsive layouts|Responsive layouts]] - Developing responsive control layouts.
 
 ### Controls
 
