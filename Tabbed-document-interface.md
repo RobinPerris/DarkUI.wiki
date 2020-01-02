@@ -23,7 +23,6 @@ Enabling this functionality is fairly simple. The `DarkDockPanel` exposes two me
 Adding these to your application is done like this.
 
 ```csharp
-DarkDockPanel DockPanel = new DarkDockPanel();
 Application.AddMessageFilter(DockPanel.DockContentDragFilter);
 Application.AddMessageFilter(DockPanel.DockResizeFilter);
 ```
